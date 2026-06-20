@@ -1,0 +1,10 @@
+/.env
+/vendor
+/node_modules
+/src/vendor
+/src/node_modules
+/src/.env
+/db_data
+/coverage
+.idea
+.vscode
